@@ -1,0 +1,23 @@
+{
+  "id": "v52-24",
+  "status": "failed",
+  "started_at": "2026-12-30T03:30:56+00:00",
+  "finished_at": "2026-12-30T03:30:56+00:00",
+  "duration_sec": 0.05,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 10943
+    }
+  ],
+  "stdout_tail": "\n[stderr]\nTraceback (most recent call last):\n  File \"/home/runner/work/cloud-open-10/cloud-open-10/results/v52-24/job.py\", line 199, in <module>\n    SPEC = {\"domain\": \"media_youtube_rss\", \"category\": \"video\", \"base\": \"https://www.youtube.com/feeds/videos.xml?channel_id={q}\", \"kind\": \"xml_entry\", \"path\": \"\", \"regex\": \"\", \"fields\": {}, \"queries\": [\"UCXuqSBlHAE6Xw-yeJA0Tunw\", \"UCBJycsmduvYEL83R_U4JriQ\", \"UCrMjcqLn0kYYbU-0PhKSxiQ\", \"UCsXVk37bltHxD1rDPwtNM8Q\"], \"pages\": 1, \"cloud\": true, \"bot\": false, \"prefix\": \"\", \"opts\": {}, \"note\": \"\"}\n                                                                                                                                                                                                                                                                                                                                                 ^^^^\nNameError: name 'true' is not defined. Did you mean: 'True'?\n",
+  "exit_code": 1
+}
