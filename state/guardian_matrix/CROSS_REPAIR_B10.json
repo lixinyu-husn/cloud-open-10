@@ -1,11 +1,12 @@
 {
- "at": "2026-12-30T01:04:52+00:00",
- "from_basket": "B15",
+ "at": "2026-12-30T01:05:11+00:00",
+ "from_basket": "B05",
  "from_role": "C",
  "target_basket": "B10",
- "workflow_rebuilt": false,
+ "workflow_rebuilt": true,
  "alive_roles_before": [
-  "A"
+  "A",
+  "B"
  ],
  "workflow_active_before": false,
  "reason": "cross_triangle_revive"
