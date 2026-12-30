@@ -1,0 +1,21 @@
+{
+  "key_id": "K28",
+  "generation": 1,
+  "salt": "72e258012100da6e6cd406d2819ca8f7",
+  "owner_name": "mm",
+  "owner_uid": "2baa72b3-e314-4810-934d-13d8248bfd2d",
+  "base_fp": "c7a0eaf87543",
+  "server_repo": "lixinyu-husn/cloud-open-10",
+  "envelope": "keys/K28-gen1.enc",
+  "cron": "27 */2 * * *",
+  "concurrency_group": "eternal-K28",
+  "triad_group": "T10",
+  "triad_role": "A",
+  "peers": [
+    "K29",
+    "K30",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "active"
+}
